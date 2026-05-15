@@ -1,0 +1,28 @@
+# Certificados y claves privadas — NUNCA subir
+flutter_application_1/assets/certs/certificate.pem.crt
+flutter_application_1/assets/certs/private.pem.key
+
+# Flutter / Dart build artifacts
+flutter_application_1/.dart_tool/
+flutter_application_1/.packages
+flutter_application_1/build/
+flutter_application_1/.flutter-plugins
+flutter_application_1/.flutter-plugins-dependencies
+flutter_application_1/pubspec.lock
+
+# Android
+flutter_application_1/android/.gradle/
+flutter_application_1/android/local.properties
+flutter_application_1/android/key.properties
+flutter_application_1/android/app/debug.keystore
+flutter_application_1/android/app/release.keystore
+
+# iOS
+flutter_application_1/ios/Pods/
+flutter_application_1/ios/.symlinks/
+
+# VSCode
+.vscode/
+
+# Claude Code internal
+.claude/
